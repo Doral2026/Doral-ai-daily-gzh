@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{文章主标题，只用于浏览器标签页与文件名，不进正文}}</title>
+</head>
+<body style="max-width:677px;margin:0 auto;padding:28px 18px;background-color:#ffffff;">
+
+<!--
+  v19 排版模板（吸收 gzh-design-v2 组件库精华，适配周配色日历）
+  组件完整代码与微信兼容铁律见 references/ui-components.md —— 排版时必须先读该文件。
+  骨架顺序（铁律）：封面 → 横滑目录 → 导语钩子 → PART 章节们 → 写在最后 → 收尾金句框 → 三连区 → 参考资料
+-->
+
+<!-- ① 杂志封面卡（ui-components.md 组件2）：顶部圆点+系列名+日期行 / 划线旧认知 / 两行大标题 / 渐变装饰条 / 钩子 / 概况行 / 渐变品牌底条（期数+时长+字数+标签 chips） -->
+
+<!-- ② 横滑目录 toc-scroll（组件3，2+ 章节必放，紧跟封面）：第一卡主色渐变高亮，末卡「PART /// 写在最后」 -->
+
+<!-- ③ 导语钩子段（150-250 字，正文不放一级标题）
+<p style="margin:0 0 1.3em;font-family:...;font-size:16px;line-height:1.8;letter-spacing:0.02em;color:#3f3f46;">{{导语}}</p>
+-->
+
+<!-- ④ PART 章节们：每个章节 = 组件4 章节标题（大数字+PART+竖线+中文标题+英文副题，四件套）+ 正文段 + 按需组件：
+     - 硬数字 → 组件5 数据卡（📊 KEY NUMBERS，2×2 或横排，替代旧的"一行文字拼数据卡"）
+     - 一句话影响 → 组件7 关键句卡（左竖条浅底卡）
+     - 行动清单 → 组件8 编号清单（圆形数字药丸）
+     - 警告 → 组件9 踩坑/警告块；补充 → 组件9 信息块
+     - 机制/路径 → 组件10 流程卡（三步横排）
+     正文关键词下划线：border-bottom:2px solid {{下划线色}};font-weight:600;
+-->
+
+<!-- ⑤ 末章「写在最后」：组件4 末章变体（∞ / LAST）+ 观点段 -->
+
+<!-- ⑥ 收尾金句框（组件6，居中虚线卡 + 主色下划线高亮；内容=收尾金句本体 10-20 字） -->
+
+<!-- ⑦ 三连互动区（组件11，每篇必放，emoji 图标点赞👍/在看👀/转发✈️，THANKS FOR READING；严禁 <svg>，公众号粘贴会剥掉） -->
+
+<!-- ⑧ 参考资料（组件12，浅灰圆角卡，REFERENCES 标签行 + 纯文本 URL 列表） -->
+
+</body>
+</html>

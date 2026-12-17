@@ -1,0 +1,83 @@
+{
+  "version": "2.9.2",
+  "note": "v2.9.2（v19.7 配套）：全系配色切换莫兰迪低饱和灰调（color_calendar 基准统一「莫兰迪扁平」，题材矩阵七色板全部莫兰迪化，见 ui-components.md）；新增 less_ai_tone 去AI味检测环节（vendor/lieflat-less-ai-tone，CC BY-NC 4.0，署名 shiujan/larashero3-dotcom）。沿用 v2.9.1 评分体系向生活落地倾斜（life_scoring_guide）+ 普通人闸门加分加大（life 行动5→+3、行动4→+2、分差≤2 life 优先）、life_sources 补检索与双脚本校验闭环。",
+  "topic_color_routing": { "note": "v19.7：配色基准=莫兰迪扁平（全系低饱和灰调）；题材命中时用 ui-components.md「题材配色矩阵」对应莫兰迪色板覆盖主色系，版式骨架不变。同一色板连续 2 期换回基准(fatigue_guard=2)。旧高饱和色板名（冷静蓝/emerald绿/暖橙/石墨极简/只此青绿/黑金/温柔玫瑰）已弃用，台账历史行中的旧色板名仅作记录。", "map": { "安全/隐私/漏洞": "莫兰迪雾蓝", "开源/工具/效率": "莫兰迪灰豆绿", "实测/评测/上手": "莫兰迪陶土", "行业格局/深度分析": "莫兰迪暖石灰", "观点/文创/叙事": "莫兰迪灰青", "商业/增长/变现": "莫兰迪驼金", "生活/健康/教育": "莫兰迪干玫瑰" } },
+  "hero_card": {
+    "note": "v18：正文第一元素=首屏导语卡（文内封面）。六元素缺一打回：①系列标签+期数(NNN,台账递增) ②大标题25px字重800手动两行+关键词粗下划线(border-bottom:7px,全卡限1处) ③一句话钩子≤30字,与标题重合≤40% ④概况路线(全文N部分讲什么) ⑤信息条:全文N部分｜约X分钟｜N字(时长=字数÷300向上取整) ⑥标签chips≤2枚白底描边胶囊。整卡浅底+1px描边+14px圆角,全内联,无flex/渐变/style标签,配色随周配色日历主色。卡内元话语零容忍,禁二维码/外链。",
+    "title_style_ref": "参考冲击式排版:一个看不见屏幕的人/用AI做了二十多部电影,关键词下垫粗色条"
+  },
+  "part_subtitle_required": {
+    "note": "v17：每个 Part 章节四件齐：大数字/PART/中文标题/英文副题。缺一即打回。",
+    "subtitle_style": "全大写、10px、字距 2.5px、辅助色、意译不直译",
+    "examples": { "货架是什么": "THE SHELF", "冷启动现实": "COLD START", "入场判断": "GO OR NO-GO", "核心发现": "KEY FINDINGS", "冲击路径": "WHO PAYS FIRST", "应对策略": "WHAT TO DO", "判断与边界": "VERDICT & CAVEAT", "诚实局限": "HONEST LIMITS", "上手路径": "HOW TO START", "运作机制": "HOW IT WORKS" }
+  },
+  "quote_box_short": {
+    "note": "v17：金句框内容=收尾金句本体，同一句不重复出现。10-20字一句说完，能被读者原样转述；禁>25字、禁反问绕弯、禁两句叠加、禁说教解释。判断法：能不能原样打给朋友。",
+    "good": ["技能是资产，货架不是护城河。", "入口变窄，比裁员来得更早。", "工具给的是镜子，答案一直在你身上。"],
+    "bad": ["平台把技能变成了商品，但商品力还是那件旧事：你解决的，是不是一个别人真愿意掏钱的具体问题。（32字+反问绕弯）"]
+  },
+  "delivery_prompt": {
+    "note": "v17：交付成品包第⑤项必附本次封面/配图生图提示词原文，用户可自行复用或改风格。",
+    "format": "配图提示词：<seedream 实际使用的 prompt 原文>"
+  },
+  "meta_language_ban": { "note": "沿用 v15/v16：元话语零容忍，含预告整类删除（明天聊聊/明日/预告）" },
+  "title_distill": { "note": "v16：疑问链定结构，标题必须再提炼为 2-6 字概括性名词短语；段一自检+段二复检" },
+  "closing_quote": { "note": "v16：收尾金句固定组件；v17 起金句本体放金句框，收尾位只留 ∞/END 标签" },
+  "color_calendar": { "mon": "莫兰迪扁平", "tue": "莫兰迪扁平", "wed": "莫兰迪扁平", "thu": "莫兰迪扁平", "fri": "莫兰迪扁平", "sat": "莫兰迪扁平", "sun": "莫兰迪扁平", "note": "v19.7：基准统一莫兰迪扁平（低饱和灰调基色：主色 #8b8885 / 浅 #d8d6d3 / 极浅 #f6f5f3 / 深字 #262524 / 下划线 #bab6b2 / 辅助灰 #a19d99）；题材命中矩阵时才换对应莫兰迪色板" },
+  "style_routing": { "map": { "锋利": { "style": "黑金女王", "alt": "石墨极简" }, "理性": { "style": "科技信息感", "alt": "石墨极简" }, "温柔": { "style": "温柔高级", "alt": "莫兰迪扁平" }, "轻松": { "style": "莫兰迪扁平", "alt": "暖橙晚报" }, "深沉": { "style": "石墨极简", "alt": "夜刊深色（慎用）" } }, "fatigue_guard": 2 },
+  "emphasis": { "underline_priority": ["改变认知的数字", "反复出现的核心概念", "反直觉的词", "想转述的短语"], "underline_never": ["修饰词", "连接词", "整句", "标题已有的词"], "underline_density": { "1000-1400字": "8-12 处", "1400-1900字": "10-16 处", "per_paragraph_max": 3, "min_gap_chars": 10 }, "sentence_highlight": { "total": "2-3 处" }, "guards": { "quote_box": 1, "data_card_group": 1, "warning_box": 1 } },
+  "hard_veto": { "desc": "一票否决", "keywords": ["数据中心", "融资", "债务", "芯片", "GPU", "算力", "资本开支", "跑分", "股价", "市值", "IPO", "财报", "人事变动", "高管"], "exceptions": "政策监管直接影响普通人用 AI 时放行" },
+  "title_ban_keywords": { "keywords": ["紧急通知", "官方刚刚宣布", "正式封杀", "一夜破万", "90% 的都", "月入 10 万", "月入十万", "删前速看", "震惊全网"] },
+  "boost_keywords": ["失业", "招聘", "薪资", "副业", "新职业", "免费", "网页版", "App 上线", "新功能人人可用", "价格下降", "教程", "开源", "中文", "正式版", "全量推送"],
+  "penalty_keywords": ["参数量", "API 定价", "benchmark", "SDK", "框架", "harness", "量化"],
+  "audience_test": { "rules": "双过=A；只过小白=B流量级；只过极客=B极客级；都不过=淘汰" },
+  "audience_gate": {
+    "note": "v2.9 普通人闸门：先分类后评分。行业大事件故事分天然高，会长期压过实用题——闸门用来纠偏，保证普通人利益。",
+    "classify": "评分前先给每个候选标注属性：life（生活向）或 industry（行业向）。判 life 的标准（满足其一即可）：①普通人看完当晚就能上手做/用（App 新功能、免费开放、工具上手）；②直接利益（就业/薪资/副业/价格变动/费用减免）；③切身风险（AI 诈骗新套路、隐私泄露自查、账号安全）；④已有中文/免费/全量推送等 boost_keywords 命中",
+    "bonus": "life 且可行动性=5 → 总分+3；life 且可行动性=4 → 总分+2（加分记入候选表，判定在加分后）",
+    "priority": "life 与 industry 总分差 ≤2 时，life 优先为主选题",
+    "quota": "每周至少 2 期主选题必须是 life 且可行动性≥4。执行：查台账近 7 天主选题属性，life 期数 <2 时，本次强制选 life 池最高分者为主选题（即使总分低于行业向强 A；行业向强 A 让位为副选题并记录原因）",
+    "action_required": "life 选题的正文必须含『今晚就能试』行动清单（编号清单组件，2-4 条，每条一句做完说清）"
+  },
+  "life_sources": {
+    "note": "v2.9 生活向数据源补检索：AI HOT 榜单行业向偏重，选题阶段在拉榜之外必须用 WebSearch 补一轮生活向检索（≥3 组关键词），候选并入评分池，来源标注 life-search。",
+    "keyword_groups": [
+      "AI App 新功能 免费 上线",
+      "AI 诈骗 防范 新套路",
+      "AI 工具 价格 下降 免费",
+      "AI 招聘 就业 影响",
+      "手机 AI 助手 更新",
+      "AI 隐私 泄露 自查",
+      "豆包 千问 元宝 DeepSeek 新功能",
+      "微信 支付宝 AI 功能"
+    ],
+    "dedup": "检索结果并入候选池前过台账去重与 hard_veto"
+  },
+  "life_scoring_guide": {    "note": "v2.9.1 评分维度向生活落地倾斜：利益相关与可行动性两维按普通人标准打分，故事性不再天然占优。",
+    "利益相关_打分标准": "普通人钱包/时间/安全利益（省钱省时、防骗、免费功能）→ 4-5 分；行业格局、技术能力、公司动向（普通人无直接钱包影响）→ 最高 3 分",
+    "可行动性_打分标准": "看完当晚就能动手（App 里点几下/改个设置/自查一遍）→ 5 分；需周末或学习成本但可落地 → 3-4 分；只能『知道一下』无动作 → 0-2 分",
+    "故事性_降权": "行业大事件（发布/攻击/融资叙事）故事分再高也不额外加权；life 题故事性弱不扣判定——由闸门 bonus 补偿",
+    "examples": {
+      "千问 App 免费代打电话": "利益 5 + 行动 5 + life bonus +3 = 拉满，稳强 A",
+      "大模型发布/黑客攻击叙事": "利益 ≤3（普通人无钱包影响）+ 无 bonus，总分难超生活题"
+    }
+  },
+  "less_ai_tone": {
+    "note": "v19.7 新增去AI味检测环节，规则与脚本来自 vendor/lieflat-less-ai-tone（出处 larashero3-dotcom/lieflat-less-ai-tone，作者 shiujan，License CC BY-NC 4.0，非商业使用需署名；商用须至 lieflat.work 购买授权）。适配细则见 references/less-ai-tone-integration.md。",
+    "when": "段一写稿完成、进 qc 之前（稿子.md 上跑）",
+    "command": "python vendor/lieflat-less-ai-tone/scripts/detect.py <稿子.md>",
+    "auto_fix_levels": "A 级机械改 + B 级白名单规则（顿号罗列/翻译腔四式/翻案腔/提示语冒号/相邻句同款）按最小改动原则自动执行",
+    "skip_levels": "C 级结构指标（公众号模板小标题/目录天然偏高，跳过）、X 级永不改、H 级比喻默认保留（无人值守无人审）",
+    "fingerprint_rules": "破折号密度>2/千字时削到 2 以下（保留 1-2 处承担强调的）；分号能安全拆句则拆；引号按引语/专名需要处理",
+    "rewrite_principles": "最小改动、信息守恒、不制造参差、结构不动、风格参考优先、改后自查三件事",
+    "retest": "改后重跑 detect.py 复测，A/B 清零、C 级无大幅摆动，改动记录（原文→改后+规则号）写入运行日志"
+  },
+  "scoring": { "dimensions": ["利益相关", "可行动性", "情绪唤起", "故事性", "时效性"], "range": "每维 0-5", "thresholds": { "strong_A": 20, "B_min": 16 } },
+  "word_count_tiers": { "news_quick": { "min": 900, "max": 1400 }, "data_deep": { "min": 1400, "max": 1900 }, "tutorial": { "min": 1200, "max": 1800 }, "roundup": { "min": 800, "max": 1300 }, "opinion": { "min": 1200, "max": 1700 } },
+  "structure": { "method": "读者疑问链定结构→标题提炼→目录测试；结语=判断+反方+金句框，无预告", "paragraph_rhythm": "每节 ≥1 短段呼吸点；首段禁背景铺垫" },
+  "source_registry": { "first_party_rule": "核心数据来自 first_party 时，正文首次提到必须点明利益关系" },
+  "differentiation": { "rule": "A级选题必做差异化切口检查" },
+  "first_screen_check": { "rule": "标题+摘要栏+第一段 3 秒答出谁该看/得到什么" },
+  "trio_consistency": { "rule": "标题/封面/摘要同一钩子，字面重合≤40%" },
+  "ops": { "heartbeat": "心跳：数据N条 ｜ 窗口24h/7d ｜ 接口正常/降级XX ｜ 执行时长M分", "ledger_cadence": "D+1 与 D+7 一句话回填", "degraded_delivery": "任一环节失败 → 交已完成部分+原因+补救指引" }
+}
