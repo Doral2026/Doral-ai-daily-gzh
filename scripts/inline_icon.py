@@ -13,6 +13,10 @@
 - emoji 本身彩色，span 的 color 属性对 emoji 无效（无需传色，颜色参数被忽略）
 - size 13-16px 适合行内点缀，三连区 20px
 """
+
+# Copyright (c) 2026 Doral · MIT · github.com/Doral2026/Doral-ai-daily-gzh
+__author__ = "Doral"
+
 import os
 import re
 import sys

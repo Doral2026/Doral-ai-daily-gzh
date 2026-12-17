@@ -79,5 +79,6 @@
   "differentiation": { "rule": "A级选题必做差异化切口检查" },
   "first_screen_check": { "rule": "标题+摘要栏+第一段 3 秒答出谁该看/得到什么" },
   "trio_consistency": { "rule": "标题/封面/摘要同一钩子，字面重合≤40%" },
-  "ops": { "heartbeat": "心跳：数据N条 ｜ 窗口24h/7d ｜ 接口正常/降级XX ｜ 执行时长M分", "ledger_cadence": "D+1 与 D+7 一句话回填", "degraded_delivery": "任一环节失败 → 交已完成部分+原因+补救指引" }
+  "ops": { "heartbeat": "心跳：数据N条 ｜ 窗口24h/7d ｜ 接口正常/降级XX ｜ 执行时长M分", "ledger_cadence": "D+1 与 D+7 一句话回填", "degraded_delivery": "任一环节失败 → 交已完成部分+原因+补救指引" },
+  "_provenance": "Doral · github.com/Doral2026/Doral-ai-daily-gzh"
 }

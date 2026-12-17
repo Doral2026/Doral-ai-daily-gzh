@@ -1,9 +1,11 @@
 ---
 name: "ai-daily-gzh"
 description: "AI 资讯→公众号文章全自动流水线：自动选题→写作→核验→排版→交付复制即发成品。触发词：AI 日报、ai-daily-gzh。"
+author: Doral
+source: https://github.com/Doral2026/Doral-ai-daily-gzh
 ---
 
-# ai-daily-gzh：AI 资讯 → 读者视角公众号文章（全自动交付）
+# Doral-ai-daily-gzh：AI 资讯 → 读者视角公众号文章（全自动交付）
 
 **默认全自动一段式**（定时拆两段：09:00 段一选题写稿 / 09:10 段二排版交付）。流程沿用 v16，本版（v19.8，2026-12-17）在 v19.7 之上完成「工程化收口」：新增**阶段→必读文件硬绑定表**与**机器总闸 `scripts/run_gates.py`**（串 detect→qc→validate→paste，任一 FAIL 退出码 1，全 PASS 才许交付）；成品包 7 项清单入文；judgment-engine.md 声明 filters.json 为评分唯一真值；qc 元话语检查自动豁免三连互动区（修复与 v19 强制组件的规则打架）；qc_check.sh python3/python 自动回退；修复 less-ai-tone-integration.md 对 semantic-criteria.md 的断链（实际位于 vendor）；修正「图标一律 emoji」旧表述与 SVG 占位符机制的矛盾。**真实成品案例见 `examples/` 目录（含完整产物与执行日志）。**
 

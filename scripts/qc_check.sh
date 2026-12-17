@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 # ai-daily-gzh 发布前机械质检脚本 v4（v16：元话语禁词新增预告类；其余沿用）
+# Author: Doral (github.com/Doral2026)
 set -uo pipefail
 PY="$(command -v python3 || command -v python)"
 

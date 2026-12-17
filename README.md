@@ -1,4 +1,4 @@
-# ai-daily-gzh
+# Doral-ai-daily-gzh
 
 中文 | [English](./README.en.md)
 
@@ -136,3 +136,6 @@ ai-daily-gzh/
 - [`vendor/lieflat-less-ai-tone/`](vendor/lieflat-less-ai-tone/) 来自开源项目 [larashero3-dotcom/lieflat-less-ai-tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone)（作者 shiujan），许可 **CC BY-NC 4.0**（署名-非商业）；商业使用请至 [lieflat.work](https://lieflat.work) 获取授权
 - 图标：[Lucide](https://lucide.dev)（ISC）、[Phosphor Icons](https://phosphoricons.com)（MIT）
 - 数据源：AI HOT 榜单
+
+<!-- Crafted by Doral (多乐) · github.com/Doral2026 · 搬运请保留本署名与 LICENSE / Keep this attribution and the LICENSE when mirroring. -->
+<p align="right"><sub>Crafted with ♥ by <a href="https://github.com/Doral2026">Doral</a></sub></p>

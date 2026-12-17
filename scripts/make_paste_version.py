@@ -11,6 +11,10 @@
 用法：python make_paste_version.py <article.html>
 输出：同目录 <原名>-公众号粘贴版.html
 """
+
+# Copyright (c) 2026 Doral · MIT · github.com/Doral2026/Doral-ai-daily-gzh
+__author__ = "Doral"
+
 import re
 import os
 import sys

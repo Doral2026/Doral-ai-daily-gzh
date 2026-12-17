@@ -12,6 +12,9 @@
 退出码: 1 = 有 ERROR（会被公众号过滤或粘贴后样式丢失）; 0 = 通过。
 """
 
+# Copyright (c) 2026 Doral · MIT · github.com/Doral2026/Doral-ai-daily-gzh
+__author__ = "Doral"
+
 import argparse
 import re
 import sys

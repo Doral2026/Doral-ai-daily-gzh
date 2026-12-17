@@ -2,6 +2,7 @@
 # ai-daily-gzh 数据拉取脚本 v2 —— AI HOT API v1
 # 用法: bash aihot_fetch.sh [24h|7d，默认 24h] [输出文件路径，缺省打印到终端]
 # 依赖: curl, jq。匿名 GET，必须带浏览器 User-Agent。
+# Author: Doral (github.com/Doral2026)
 set -euo pipefail
 
 WINDOW="${1:-24h}"

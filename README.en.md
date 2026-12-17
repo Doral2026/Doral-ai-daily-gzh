@@ -1,4 +1,4 @@
-# ai-daily-gzh
+# Doral-ai-daily-gzh
 
 English | [中文](./README.md)
 
@@ -93,3 +93,6 @@ Open the `-公众号粘贴版.html` file in a browser → select all on the rend
 - [`vendor/lieflat-less-ai-tone/`](vendor/lieflat-less-ai-tone/) comes from the open-source project [larashero3-dotcom/lieflat-less-ai-tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone) (author shiujan), licensed **CC BY-NC 4.0** (attribution, non-commercial); for commercial use, obtain authorization from [lieflat.work](https://lieflat.work)
 - Icons: [Lucide](https://lucide.dev) (ISC), [Phosphor Icons](https://phosphoricons.com) (MIT)
 - Data source: AI HOT lists
+
+<!-- Crafted by Doral (多乐) · github.com/Doral2026 · 搬运请保留本署名与 LICENSE / Keep this attribution and the LICENSE when mirroring. -->
+<p align="right"><sub>Crafted with ♥ by <a href="https://github.com/Doral2026">Doral</a></sub></p>

@@ -6,6 +6,10 @@
   python scripts/run_gates.py "<标题>" "<摘要>" <article.html> [--draft 稿子.md]
 路径基于脚本所在 skill 根目录解析，与当前工作目录无关。
 """
+
+# Copyright (c) 2026 Doral · MIT · github.com/Doral2026/Doral-ai-daily-gzh
+__author__ = "Doral"
+
 import argparse
 import os
 import shutil

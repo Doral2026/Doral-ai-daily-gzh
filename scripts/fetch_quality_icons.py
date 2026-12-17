@@ -3,6 +3,10 @@
 1. Lucide（线性描边，stroke=currentColor 可继承主色）→ assets/icons-lucide/
 2. Phosphor duotone（双色填充，点缀用）→ assets/icons-duotone/
 """
+
+# Copyright (c) 2026 Doral · MIT · github.com/Doral2026/Doral-ai-daily-gzh
+__author__ = "Doral"
+
 import urllib.request, os
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # skill 根目录
