@@ -1,5 +1,7 @@
 # ai-daily-gzh
 
+中文 | [English](./README.en.md)
+
 [![Version](https://img.shields.io/badge/version-v19.8-blue)](#-快速开始)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20WorkBuddy-lightgrey)](#-快速开始)
 [![Python](https://img.shields.io/badge/python-3.10%2B-green)](#-依赖)
@@ -12,6 +14,12 @@
 ## 🖼 成品预览
 
 ![封面预览](examples/2026-12-17-astra-遮图换法/封面图-235.png)
+
+**预览版 HTML 实际渲染效果**（浏览器打开成品文件截图）：
+
+![排版效果截图](docs/screenshot/preview-top.png)
+
+> 📄 完整长图见 [`docs/screenshot/preview-full.png`](docs/screenshot/preview-full.png)（整篇文章从头到尾）· 粘贴版首屏见 [`docs/screenshot/paste-top.png`](docs/screenshot/paste-top.png)
 
 真实成品案例（含全部过程产物）：[`examples/2026-12-17-astra-遮图换法/`](examples/2026-12-17-astra-遮图换法/) —— 打开其中的 `2026-12-17-astra-遮图换法.html` 即可在浏览器查看最终排版效果。
 
@@ -128,21 +136,3 @@ ai-daily-gzh/
 - [`vendor/lieflat-less-ai-tone/`](vendor/lieflat-less-ai-tone/) 来自开源项目 [larashero3-dotcom/lieflat-less-ai-tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone)（作者 shiujan），许可 **CC BY-NC 4.0**（署名-非商业）；商业使用请至 [lieflat.work](https://lieflat.work) 获取授权
 - 图标：[Lucide](https://lucide.dev)（ISC）、[Phosphor Icons](https://phosphoricons.com)（MIT）
 - 数据源：AI HOT 榜单
-
----
-
-## 🌐 English
-
-**ai-daily-gzh** — an automated pipeline that turns daily AI news into a polished, publication-ready WeChat Official Account article: **topic selection → drafting → AI-tone removal → multi-source fact-check → typesetting → machine quality gates → copy-and-publish package**.
-
-Built as an Agent Skill for [WorkBuddy](https://www.workbuddy.cn). Each run pulls AI hot-list data from two time windows (24h + 7d), scores topics through a "general-reader gate", and produces a WeChat-safe article with Morandi low-saturation theming, component-based inline styles, dual delivery (preview + paste-safe HTML), and a real case with full artifacts in [`examples/`](examples/2026-12-17-astra-遮图换法/).
-
-| Key features | |
-|---|---|
-| Topic selection | Dual-window hot lists + lifestyle-oriented scoring gate |
-| Fact-checking | 4–6 independent sources per main topic |
-| AI-tone removal | Integrated [lieflat-less-ai-tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone) with A/B pattern rewriting & re-audit |
-| Typesetting | Component-based, inline styles, WeChat paste-safe, 76 Lucide + 18 Phosphor SVG icons |
-| Delivery | Preview version + paste version, machine gate `scripts/run_gates.py` |
-
-**License**: skill code & rules under MIT (excluding `vendor/`); the vendored [lieflat-less-ai-tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone) is CC BY-NC 4.0 by shiujan — commercial use requires authorization from [lieflat.work](https://lieflat.work).
