@@ -11,6 +11,8 @@ English | [中文](./README.md)
 
 An automated WeChat article-writing skill built for the [WorkBuddy](https://www.workbuddy.cn) / Agent Skill ecosystem. Each run pulls data from the AI hot lists in two time windows (24h + 7d), scores topics through a "general-reader gate", and produces a high-quality article that fits WeChat's typesetting constraints — Morandi low-saturation palette, component-based layout, dual delivery (preview version + paste version), all gated by script-based machine checks.
 
+> **🧩 Compatible clients**: This skill follows the universal Agent Skills spec and works in **Trae CN, Qoder, WorkBuddy, Claude Code, Codex, Cursor** — any agent client that supports Skills. Load the `skills/<dir>/` folder (or `SKILL.md` + `references/` + `scripts/`) into your client's skills directory. (Deep automation relies on WorkBuddy scheduled tasks; in other clients, run `scripts/run_gates.py` and other scripts manually to reuse the pipeline.)
+
 ## 🖼 Preview
 
 ![Cover preview](examples/2026-12-17-astra-遮图换法/封面图-235.png)

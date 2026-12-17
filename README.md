@@ -11,6 +11,8 @@
 
 一个面向 [WorkBuddy](https://www.workbuddy.cn) / Agent Skill 体系的公众号自动化写作技能。每天从 AI 热榜双窗口（24h + 7d）拉取数据，按「普通人闸门」评分选题，产出符合微信排版约束的高质感文章——莫兰迪低饱和配色、组件化版式、双版本交付（预览版 + 公众号粘贴版），全程由脚本机器闸把关。
 
+> **🧩 适用客户端**：本 Skill 遵循通用 Agent Skills 规范，**Trae CN · Qoder · WorkBuddy · Claude Code · Codex · Cursor** 等任意支持 Skills 的 Agent 客户端均可使用——将本仓库 `skills/<技能目录>/`（或根目录的 `SKILL.md` + `references/` + `scripts/`）装入对应客户端的技能目录即可，安装路径细节见各客户端文档。（深度自动化依赖 WorkBuddy 定时任务；其他客户端可手动运行 `scripts/run_gates.py` 等脚本复用流水线）
+
 ## 🖼 成品预览
 
 ![封面预览](examples/2026-12-17-astra-遮图换法/封面图-235.png)
