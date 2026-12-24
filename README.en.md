@@ -96,5 +96,14 @@ Open the `-公众号粘贴版.html` file in a browser → select all on the rend
 - Icons: [Lucide](https://lucide.dev) (ISC), [Phosphor Icons](https://phosphoricons.com) (MIT)
 - Data source: AI HOT lists
 
+## About the Author
+
+**Doral (`多乐Doral`)** — builds practical AI agent workbenches, RAG knowledge bases, business ledgers and reusable Agent Skills for office teams and business owners.
+
+- GitHub: [https://github.com/Doral2026](https://github.com/Doral2026)
+- WeChat: `DORAL2026`
+
+---
+
 <!-- Crafted by Doral (多乐) · github.com/Doral2026 · 搬运请保留本署名与 LICENSE / Keep this attribution and the LICENSE when mirroring. -->
 <p align="right"><sub>Crafted with ♥ by <a href="https://github.com/Doral2026">Doral</a></sub></p>
