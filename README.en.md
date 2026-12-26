@@ -93,6 +93,7 @@ Open the `-公众号粘贴版.html` file in a browser → select all on the rend
 
 - Skill code & rules in this repo: **MIT** (excluding `vendor/`)
 - [`vendor/lieflat-less-ai-tone/`](vendor/lieflat-less-ai-tone/) comes from the open-source project [larashero3-dotcom/lieflat-less-ai-tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone) (author shiujan), licensed **CC BY-NC 4.0** (attribution, non-commercial); for commercial use, obtain authorization from [lieflat.work](https://lieflat.work)
+- Typesetting components & WeChat-compat validation: core mechanisms ported from [isjiamu/gzh-design-skill](https://github.com/isjiamu/gzh-design-skill) (the gzh-design-v2 typesetting engine) — the magazine cover card, horizontal TOC, key-number cards and the whole component library trace back to it
 - Icons: [Lucide](https://lucide.dev) (ISC), [Phosphor Icons](https://phosphoricons.com) (MIT)
 - Data source: AI HOT lists
 

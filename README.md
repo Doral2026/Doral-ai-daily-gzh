@@ -136,6 +136,7 @@ ai-daily-gzh/
 
 - 本仓库技能代码与规则：**MIT**（vendor 除外）
 - [`vendor/lieflat-less-ai-tone/`](vendor/lieflat-less-ai-tone/) 来自开源项目 [larashero3-dotcom/lieflat-less-ai-tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone)（作者 shiujan），许可 **CC BY-NC 4.0**（署名-非商业）；商业使用请至 [lieflat.work](https://lieflat.work) 获取授权
+- 排版组件与微信兼容校验：核心机制移植自 [isjiamu/gzh-design-skill](https://github.com/isjiamu/gzh-design-skill)（gzh-design-v2 公众号排版引擎），杂志封面卡、横滑目录、数据卡等组件库精华与微信实测经验均源于此
 - 图标：[Lucide](https://lucide.dev)（ISC）、[Phosphor Icons](https://phosphoricons.com)（MIT）
 - 数据源：AI HOT 榜单
 
