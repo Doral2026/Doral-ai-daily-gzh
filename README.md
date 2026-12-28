@@ -1,5 +1,7 @@
 # Doral-ai-daily-gzh
 
+**Automated pipeline: AI news → polished WeChat Official Account article, six quality gates.**
+
 中文 | [English](./README.en.md)
 
 [![Version](https://img.shields.io/badge/version-v19.8-blue)](#-快速开始)
